@@ -85,15 +85,16 @@ const BusinessCard: React.FC<BusinessCardProps> = ({ data }) => {
                                 className="grid grid-cols-1 md:grid-cols-2 gap-4"
                             >
                                 {/* Address */}
-                                {/* <div className="flex items-start gap-3.5 p-4 rounded-xl bg-slate-950/40 border border-slate-800/40 hover:border-slate-700/60 transition-colors">
+                                <div className="flex items-start gap-3.5 p-4 rounded-xl bg-slate-950/40 border border-slate-800/40 hover:border-slate-700/60 transition-colors">
                                     <div className="p-2.5 rounded-lg bg-primary/10 text-primary mt-0.5">
                                         <i className="fa-solid fa-location-dot text-base" />
                                     </div>
                                     <div>
                                         <span className="block text-xs text-slate-500 font-bold uppercase tracking-wider mb-0.5">Location</span>
-                                        <p className="text-slate-300 text-sm font-medium leading-relaxed">{data.accountAddress}</p>
+                                        {/* <p className="text-slate-300 text-sm font-medium leading-relaxed">{data.accountAddress}</p> */}
+                                        <p className="text-slate-300 text-sm font-medium leading-relaxed">Southern California</p>
                                     </div>
-                                </div> */}
+                                </div>
 
                                 {/* Teléfonos */}
                                 <div className="flex items-start gap-3.5 p-4 rounded-xl bg-slate-950/40 border border-slate-800/40 hover:border-slate-700/60 transition-colors">
